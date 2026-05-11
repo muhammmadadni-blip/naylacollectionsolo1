@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nayla Collection</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- ICON -->
+  <script src="https://kit.fontawesome.com/4c3b6a2f13.js" crossorigin="anonymous"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="logo">
+      Nayla Collection
+    </div>
+
+    <div class="cart-icon" onclick="toggleCart()">
+
+      <i class="fas fa-shopping-bag"></i>
+
+      <span id="cart-count">
+        0
+      </span>
+
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Nayla Collection</h1>
+
+      <p>
+        Mukena nyaman, cantik, dan elegan untuk ibadah terbaikmu.
+      </p>
+
+      <a href="#products" class="hero-btn">
+        Belanja Sekarang
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+
+    <div class="section-title">
+
+      <h2>Katalog Mukena</h2>
+
+      <p>
+        Mukena premium dengan desain modern dan feminin.
+      </p>
+
+    </div>
+
+    <div class="product-grid">
+
+      <!-- PRODUCT 1 -->
+      <div class="product-card">
+
+        <img src="images/Product_Mukena Silk Aisyah.jpg">
+
+        <div class="product-info">
+
+          <h3>Mukena Silk Aisyah</h3>
+
+          <p>
+            Bahan lembut dan adem digunakan sehari-hari.
+          </p>
+
+          <div class="price">
+            Rp100.000
+          </div>
+
+          <button onclick="addToCart(
+          'Mukena Silk Aisyah',
+          100000,
+          'https://shopee.co.id/product/201525421/40222947156'
+          )">
+
+            Tambah ke Keranjang
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="product-card">
+
+        <img src="images/Product_Mukena Premium Zahra.jpg">
+
+        <div class="product-info">
+
+          <h3>Mukena Premium Zahra</h3>
+
+          <p>
+            Desain elegan dengan warna feminin modern.
+          </p>
+
+          <div class="price">
+            Rp100.000
+          </div>
+
+          <button onclick="addToCart(
+          'Mukena Premium Zahra',
+          100000,
+          'https://shopee.co.id/product/201525421/11914434318/'
+          )">
+
+            Tambah ke Keranjang
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="product-card">
+
+        <img src="images/Product_Mukena Daily Maryam.jpg">
+
+        <div class="product-info">
+
+          <h3>Mukena Daily Maryam</h3>
+
+          <p>
+            Nyaman dipakai untuk aktivitas ibadah harian.
+          </p>
+
+          <div class="price">
+            Rp100.000
+          </div>
+
+          <button onclick="addToCart(
+          'Mukena Daily Maryam',
+          100000,
+          'https://shopee.co.id/product/201525421/28141852684/'
+          )">
+
+            Tambah ke Keranjang
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="product-card">
+
+        <img src="images/Product_Mukena Velvet Safa.jpg">
+
+        <div class="product-info">
+
+          <h3>Mukena Velvet Safa</h3>
+
+          <p>
+            Tampilan mewah dengan bahan premium lembut.
+          </p>
+
+          <div class="price">
+            Rp100.000
+          </div>
+
+          <button onclick="addToCart(
+          'Mukena Velvet Safa',
+          100000,
+          'https://shopee.co.id/product/201525421/24895053484/'
+          )">
+
+            Tambah ke Keranjang
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 5 -->
+      <div class="product-card">
+
+        <img src="images/Product_Mukena Travel Hana.jpg">
+
+        <div class="product-info">
+
+          <h3>Mukena Travel Hana</h3>
+
+          <p>
+            Praktis dibawa bepergian dan ringan digunakan.
+          </p>
+
+          <div class="price">
+            Rp100.000
+          </div>
+
+          <button onclick="addToCart(
+          'Mukena Travel Hana',
+          100000,
+          'https://shopee.co.id/product/201525421/26890095985/'
+          )">
+
+            Tambah ke Keranjang
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="advantages">
+
+    <div class="section-title">
+
+      <h2>Kenapa Nayla Collection?</h2>
+
+    </div>
+
+    <div class="adv-grid">
+
+      <div class="adv-card">
+
+        <i class="fas fa-cloud"></i>
+
+        <h3>Bahan Nyaman</h3>
+
+        <p>
+          Adem dan lembut dipakai sehari-hari.
+        </p>
+
+      </div>
+
+      <div class="adv-card">
+
+        <i class="fas fa-gem"></i>
+
+        <h3>Desain Elegan</h3>
+
+        <p>
+          Model premium feminin modern.
+        </p>
+
+      </div>
+
+      <div class="adv-card">
+
+        <i class="fas fa-heart"></i>
+
+        <h3>Harga Terjangkau</h3>
+
+        <p>
+          Kualitas premium dengan harga ramah.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="testimonials">
+
+    <div class="section-title">
+
+      <h2>Testimoni Pelanggan</h2>
+
+    </div>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card">
+
+        <p>
+          “Bahannya adem dan tampilannya cantik banget.”
+        </p>
+
+        <h4>— Sarah</h4>
+
+      </div>
+
+      <div class="testimonial-card">
+
+        <p>
+          “Packaging mewah dan cocok buat hadiah.”
+        </p>
+
+        <h4>— Alya</h4>
+
+      </div>
+
+      <div class="testimonial-card">
+
+        <p>
+          “Kualitas premium tapi harganya masih terjangkau.”
+        </p>
+
+        <h4>— Nabila</h4>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CART -->
+  <div class="cart-sidebar" id="cart">
+
+    <div class="cart-header">
+
+      <h2>Keranjang</h2>
+
+      <button onclick="toggleCart()">
+        ✕
+      </button>
+
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+
+      <h3>
+        Total:
+        <span id="total">
+          Rp0
+        </span>
+      </h3>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <h3>Nayla Collection</h3>
+
+    <p>WhatsApp : 0812-3456-7890</p>
+
+    <p>Instagram : @naylacollection</p>
+
+    <p>Solo, Indonesia</p>
+
+    <div class="copyright">
+
+      © 2026 Nayla Collection
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
